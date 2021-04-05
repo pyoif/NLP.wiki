@@ -1,0 +1,5 @@
+* [installation](Installation)
+* [Function Reference](FRef)
+   * [Initialization](FRef_Init)
+   * [Text Correction](FRef_TextCorrection)
+   * [Text Completion](FRef_TextCompletion)
