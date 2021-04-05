@@ -1,5 +1,5 @@
 ## Function Reference
 
 ### Table Of Content:
-  * [Text Correction](FRef_TextCorrection)
-  * [Text Completion](FRef_TextCompletion)
+  * [Text Correction](TextCorrection)
+  * [Text Completion](TextCompletion)
